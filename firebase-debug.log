@@ -1,283 +1,220 @@
-[debug] [2026-01-03T00:28:04.969Z] ----------------------------------------------------------------------
-[debug] [2026-01-03T00:28:04.971Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/c776mhyhgykcld7p90ajrka149ifn61a-firebase-tools-14.26.0/lib/node_modules/firebase-tools/lib/bin/firebase.js apphosting:backends:create --project dreamweaver-a82ac
-[debug] [2026-01-03T00:28:04.972Z] CLI Version:   14.26.0
-[debug] [2026-01-03T00:28:04.972Z] Platform:      linux
-[debug] [2026-01-03T00:28:04.972Z] Node Version:  v20.19.1
-[debug] [2026-01-03T00:28:04.973Z] Time:          Sat Jan 03 2026 00:28:04 GMT+0000 (Coordinated Universal Time)
-[debug] [2026-01-03T00:28:04.973Z] ----------------------------------------------------------------------
-[debug] 
-[debug] [2026-01-03T00:28:04.982Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:04.983Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:04.987Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:04.987Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:04.988Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:04.988Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:04.990Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts/firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com:testIamPermissions [none]
-[debug] [2026-01-03T00:28:04.991Z] >>> [apiv2][(partial)header] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts/firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com:testIamPermissions x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T00:28:04.991Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts/firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
-[debug] [2026-01-03T00:28:05.337Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts/firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com:testIamPermissions 200
-[debug] [2026-01-03T00:28:05.337Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts/firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
-[debug] [2026-01-03T00:28:05.339Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.339Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.339Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:05.339Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:05.339Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts [none]
-[debug] [2026-01-03T00:28:05.340Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts {"accountId":"firebase-app-hosting-compute","serviceAccount":{"displayName":"Firebase App Hosting compute service account","description":"Default service account used to run builds and deploys for Firebase App Hosting"}}
-[debug] [2026-01-03T00:28:05.794Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts 409
-[debug] [2026-01-03T00:28:05.794Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/dreamweaver-a82ac/serviceAccounts [omitted]
-[debug] [2026-01-03T00:28:05.796Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.797Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.797Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:05.797Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:05.797Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy [none]
-[debug] [2026-01-03T00:28:05.943Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy 200
-[debug] [2026-01-03T00:28:05.944Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy {"version":1,"etag":"BwZHcODy5Gc=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[debug] [2026-01-03T00:28:05.949Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.949Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:05.949Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:05.950Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:05.950Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy [none]
-[debug] [2026-01-03T00:28:05.950Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"policy":{"version":1,"etag":"BwZHcODy5Gc=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]},"updateMask":"bindings"}
-[debug] [2026-01-03T00:28:06.693Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy 200
-[debug] [2026-01-03T00:28:06.693Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[debug] [2026-01-03T00:28:06.695Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:06.695Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:06.695Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:06.695Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:06.696Z] >>> [apiv2][query] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations 
-[debug] [2026-01-03T00:28:07.042Z] <<< [apiv2][status] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations 200
-[debug] [2026-01-03T00:28:07.043Z] <<< [apiv2][body] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations {"locations":[{"name":"projects/dreamweaver-a82ac/locations/asia-east1","locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/dreamweaver-a82ac/locations/asia-southeast1","locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/dreamweaver-a82ac/locations/europe-west4","locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/dreamweaver-a82ac/locations/us-central1","locationId":"us-central1","displayName":"Iowa"},{"name":"projects/dreamweaver-a82ac/locations/us-east4","locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/dreamweaver-a82ac/locations/us-east5","locationId":"us-east5","displayName":"Columbus"}]}
-[info] ✔  Location set to us-central1.
- 
-[info] i  === Set up your backend 
-[debug] [2026-01-03T00:28:28.214Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:28.215Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:28.215Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:28.216Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:28.216Z] >>> [apiv2][query] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations/us-central1/backends/DreamWeaver [none]
-[debug] [2026-01-03T00:28:28.490Z] <<< [apiv2][status] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations/us-central1/backends/DreamWeaver 404
-[debug] [2026-01-03T00:28:28.491Z] <<< [apiv2][body] GET https://firebaseapphosting.googleapis.com/v1beta/projects/dreamweaver-a82ac/locations/us-central1/backends/DreamWeaver {"error":{"code":404,"message":"Resource 'projects/dreamweaver-a82ac/locations/us-central1/backends/DreamWeaver' was not found","status":"NOT_FOUND","details":[{"@type":"type.googleapis.com/google.rpc.ResourceInfo","resourceName":"projects/dreamweaver-a82ac/locations/us-central1/backends/DreamWeaver"}]}}
-[info] ✔  Name set to DreamWeaver
- 
-[info] i  === Import a GitHub repository 
-[debug] [2026-01-03T00:28:34.333Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.334Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.335Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:34.335Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:34.336Z] >>> [apiv2][query] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections pageSize=1000&pageToken=
-[debug] [2026-01-03T00:28:34.599Z] <<< [apiv2][status] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections 200
-[debug] [2026-01-03T00:28:34.599Z] <<< [apiv2][body] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections {}
-[debug] [2026-01-03T00:28:34.601Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.602Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.602Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:34.602Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:34.605Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudresourcemanager.googleapis.com [none]
-[debug] [2026-01-03T00:28:34.605Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudresourcemanager.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T00:28:34.966Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudresourcemanager.googleapis.com 200
-[debug] [2026-01-03T00:28:34.968Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudresourcemanager.googleapis.com [omitted]
-[debug] [2026-01-03T00:28:34.978Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.979Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:34.979Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:34.979Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:34.979Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac [none]
-[debug] [2026-01-03T00:28:35.082Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac 200
-[debug] [2026-01-03T00:28:35.084Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac {"projectNumber":"689469361706","projectId":"dreamweaver-a82ac","lifecycleState":"ACTIVE","name":"DreamWeaver","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-01-03T00:14:42.222134Z"}
-[debug] [2026-01-03T00:28:35.086Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:35.086Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:35.086Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:35.087Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:35.087Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy [none]
-[debug] [2026-01-03T00:28:35.241Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy 200
-[debug] [2026-01-03T00:28:35.242Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy {"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[info] i  To create a new GitHub connection, Secret Manager Admin role (roles/secretmanager.admin) is required on the Developer Connect Service Agent. 
-[debug] [2026-01-03T00:28:43.510Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:43.511Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:43.512Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:43.512Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:43.513Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy [none]
-[debug] [2026-01-03T00:28:43.639Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy 200
-[debug] [2026-01-03T00:28:43.639Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy {"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[debug] [2026-01-03T00:28:43.640Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:43.640Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:43.640Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:43.641Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:43.642Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy [none]
-[debug] [2026-01-03T00:28:43.642Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"policy":{"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/secretmanager.admin","members":["serviceAccount:service-689469361706@gcp-sa-devconnect.iam.gserviceaccount.com"]}]},"updateMask":"bindings"}
-[debug] [2026-01-03T00:28:44.348Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy 400
-[debug] [2026-01-03T00:28:44.348Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"error":{"code":400,"message":"Service account service-689469361706@gcp-sa-devconnect.iam.gserviceaccount.com does not exist.","status":"INVALID_ARGUMENT"}}
-[info] i  apphosting: generating the service identity for developerconnect.googleapis.com... 
-[debug] [2026-01-03T00:28:44.350Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:44.350Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:44.351Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:44.351Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:44.351Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/689469361706/services/developerconnect.googleapis.com:generateServiceIdentity [none]
-[debug] [2026-01-03T00:28:44.351Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/689469361706/services/developerconnect.googleapis.com:generateServiceIdentity x-goog-quota-user=projects/689469361706
-[debug] [2026-01-03T00:28:44.352Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/689469361706/services/developerconnect.googleapis.com:generateServiceIdentity {}
-[debug] [2026-01-03T00:28:44.994Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/689469361706/services/developerconnect.googleapis.com:generateServiceIdentity 200
-[debug] [2026-01-03T00:28:44.994Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/689469361706/services/developerconnect.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-689469361706@gcp-sa-devconnect.iam.gserviceaccount.com","uniqueId":"105815778380402535968"}}
-[debug] [2026-01-03T00:28:44.995Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:44.995Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:44.995Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:44.995Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:44.996Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy [none]
-[debug] [2026-01-03T00:28:45.134Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy 200
-[debug] [2026-01-03T00:28:45.134Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:getIamPolicy {"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[debug] [2026-01-03T00:28:45.135Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:45.135Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:45.136Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:45.136Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:45.136Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy [none]
-[debug] [2026-01-03T00:28:45.136Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"policy":{"version":1,"etag":"BwZHcOZXT0U=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/secretmanager.admin","members":["serviceAccount:service-689469361706@gcp-sa-devconnect.iam.gserviceaccount.com"]}]},"updateMask":"bindings"}
-[debug] [2026-01-03T00:28:45.890Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy 200
-[debug] [2026-01-03T00:28:45.890Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dreamweaver-a82ac:setIamPolicy {"version":1,"etag":"BwZHcOitgx0=","bindings":[{"role":"roles/cloudbuild.builds.builder","members":["serviceAccount:689469361706@cloudbuild.gserviceaccount.com"]},{"role":"roles/cloudbuild.serviceAgent","members":["serviceAccount:service-689469361706@gcp-sa-cloudbuild.iam.gserviceaccount.com"]},{"role":"roles/containerregistry.ServiceAgent","members":["serviceAccount:service-689469361706@containerregistry.iam.gserviceaccount.com"]},{"role":"roles/developerconnect.readTokenAccessor","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/editor","members":["serviceAccount:689469361706-compute@developer.gserviceaccount.com"]},{"role":"roles/firebase.managementServiceAgent","members":["serviceAccount:service-689469361706@gcp-sa-firebase.iam.gserviceaccount.com"]},{"role":"roles/firebase.sdkAdminServiceAgent","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com","serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/firebaseapphosting.computeRunner","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/iam.serviceAccountTokenCreator","members":["serviceAccount:firebase-adminsdk-fbsvc@dreamweaver-a82ac.iam.gserviceaccount.com"]},{"role":"roles/owner","members":["user:Karthik.hegde118@gmail.com"]},{"role":"roles/run.serviceAgent","members":["serviceAccount:service-689469361706@serverless-robot-prod.iam.gserviceaccount.com"]},{"role":"roles/secretmanager.admin","members":["serviceAccount:service-689469361706@gcp-sa-devconnect.iam.gserviceaccount.com"]},{"role":"roles/storage.objectViewer","members":["serviceAccount:firebase-app-hosting-compute@dreamweaver-a82ac.iam.gserviceaccount.com"]}]}
-[info] ✔  Successfully granted the required role to the Developer Connect Service Agent!
- 
-[debug] [2026-01-03T00:28:45.892Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:45.892Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:45.892Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:45.893Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:45.893Z] >>> [apiv2][query] POST https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections connectionId=apphosting-github-conn-hvpqnx
-[debug] [2026-01-03T00:28:45.893Z] >>> [apiv2][body] POST https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections {"githubConfig":{"githubApp":"FIREBASE"}}
-[debug] [2026-01-03T00:28:50.247Z] <<< [apiv2][status] POST https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections 200
-[debug] [2026-01-03T00:28:50.248Z] <<< [apiv2][body] POST https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/connections {"name":"projects/dreamweaver-a82ac/locations/us-central1/operations/operation-1767400126133-64770e8b1b57f-57aa5742-fba430a4","metadata":{"@type":"type.googleapis.com/google.cloud.developerconnect.v1.OperationMetadata","createTime":"2026-01-03T00:28:50.213947847Z","target":"projects/dreamweaver-a82ac/locations/us-central1/connections/apphosting-github-conn-hvpqnx","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
-[debug] [2026-01-03T00:28:50.251Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:50.251Z] No OAuth tokens found
-[debug] [2026-01-03T00:28:50.253Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T00:28:50.253Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T00:28:50.254Z] >>> [apiv2][query] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/operations/operation-1767400126133-64770e8b1b57f-57aa5742-fba430a4 [none]
-[debug] [2026-01-03T00:28:50.348Z] <<< [apiv2][status] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/operations/operation-1767400126133-64770e8b1b57f-57aa5742-fba430a4 200
-[debug] [2026-01-03T00:28:50.350Z] <<< [apiv2][body] GET https://developerconnect.googleapis.com/v1/projects/dreamweaver-a82ac/locations/us-central1/operations/operation-1767400126133-64770e8b1b57f-57aa5742-fba430a4 {"name":"projects/dreamweaver-a82ac/locations/us-central1/operations/operation-1767400126133-64770e8b1b57f-57aa5742-fba430a4","metadata":{"@type":"type.googleapis.com/google.cloud.developerconnect.v1.OperationMetadata","createTime":"2026-01-03T00:28:50.213947847Z","endTime":"2026-01-03T00:28:50.244336586Z","target":"projects/dreamweaver-a82ac/locations/us-central1/connections/apphosting-github-conn-hvpqnx","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":true,"response":{"@type":"type.googleapis.com/google.cloud.developerconnect.v1.Connection","name":"projects/dreamweaver-a82ac/locations/us-central1/connections/apphosting-github-conn-hvpqnx","createTime":"2026-01-03T00:28:50.210195258Z","updateTime":"2026-01-03T00:28:50.210195258Z","githubConfig":{"githubApp":"FIREBASE"},"installationState":{"stage":"PENDING_USER_OAUTH","message":"Please log in to https://github.com using a robot account and then follow this link to authorize Developer Connect to access that account. After authorization, your GitHub authorization token will be stored in Cloud Secret Manager.","actionUri":"https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fconsole.cloud.google.com%2Fdeveloper-connect%2Ffinish-setup%3Fstate%3D%257B%2522connection%2522%253A%2B%2522projects%252Fdreamweaver-a82ac%252Flocations%252Fus-central1%252Fconnections%252Fapphosting-github-conn-hvpqnx%2522%257D"},"uid":"5b6e577f-3acb-415f-817c-48c0e201f784"}}
-[info] i  Please authorize the Firebase GitHub app by visiting this url: 
-[info] i  	http://localhost:9005 
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:30.597Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:30.602Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:37.841Z] Running auto auth
-[debug] [2026-01-03T06:35:37.842Z] Running auto auth
-[debug] [2026-01-03T06:35:37.893Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:37.896Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
-[debug] [2026-01-03T06:35:38.022Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.029Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
-[debug] [2026-01-03T06:35:38.176Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
-[debug] [2026-01-03T06:35:38.177Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
-[debug] [2026-01-03T06:35:38.195Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.196Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.199Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.200Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.200Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.201Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.205Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.249Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.251Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.251Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.256Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.256Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.260Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.260Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.267Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.268Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.274Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.274Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.278Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.278Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.281Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.281Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.284Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
-[debug] [2026-01-03T06:35:38.284Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.397Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
-[debug] [2026-01-03T06:35:38.398Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
-[debug] [2026-01-03T06:35:38.401Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.401Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.402Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.404Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.404Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.405Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.406Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.436Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.437Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.437Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.444Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.444Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.451Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.451Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.455Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.464Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.470Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.470Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.473Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.473Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.475Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com [none]
-[debug] [2026-01-03T06:35:38.475Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.478Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
-[debug] [2026-01-03T06:35:38.478Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
-[debug] [2026-01-03T06:35:38.628Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com 200
-[debug] [2026-01-03T06:35:38.628Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.652Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
-[debug] [2026-01-03T06:35:38.652Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
-[debug] [2026-01-03T06:35:38.676Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
-[debug] [2026-01-03T06:35:38.676Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.680Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com 200
-[debug] [2026-01-03T06:35:38.680Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.689Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com 200
-[debug] [2026-01-03T06:35:38.690Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.712Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
-[debug] [2026-01-03T06:35:38.712Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.714Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
-[debug] [2026-01-03T06:35:38.715Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.727Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com 200
-[debug] [2026-01-03T06:35:38.729Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:47.914Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:47.917Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:47.919Z] Checked if tokens are valid: false, expires at: 1767434036007
+[debug] [2026-01-03T20:22:47.920Z] Checked if tokens are valid: false, expires at: 1767434036007
+[debug] [2026-01-03T20:22:47.920Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T20:22:47.923Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T20:22:47.923Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T20:22:47.926Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:47.927Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:47.927Z] Checked if tokens are valid: false, expires at: 1767434036007
+[debug] [2026-01-03T20:22:47.927Z] Checked if tokens are valid: false, expires at: 1767434036007
+[debug] [2026-01-03T20:22:47.928Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T20:22:47.928Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T20:22:47.929Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T20:22:48.019Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-01-03T20:22:48.020Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T20:22:48.040Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:22:48.069Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-01-03T20:22:48.069Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T20:22:48.089Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:22:48.183Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:22:48.184Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:22:48.201Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.201Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.202Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.202Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.203Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.204Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.231Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.231Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.232Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.232Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.234Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.235Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.237Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.238Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.240Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
+[debug] [2026-01-03T20:22:48.240Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.312Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:22:48.313Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:22:48.316Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.318Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.319Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.319Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.320Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.320Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.340Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.341Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.341Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.341Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.344Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.345Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.349Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-03T20:22:48.349Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.351Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
+[debug] [2026-01-03T20:22:48.352Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:22:48.567Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
+[debug] [2026-01-03T20:22:48.567Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
+[debug] [2026-01-03T20:22:48.601Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-03T20:22:48.601Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.629Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-03T20:22:48.629Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.653Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
+[debug] [2026-01-03T20:22:48.653Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.669Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
+[debug] [2026-01-03T20:22:48.670Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
+[debug] [2026-01-03T20:22:48.692Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-03T20:22:48.692Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.718Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
+[debug] [2026-01-03T20:22:48.718Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.737Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-03T20:22:48.742Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:38.742Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:38.742Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T06:35:38.743Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.743Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
-[debug] [2026-01-03T06:35:38.816Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
-[debug] [2026-01-03T06:35:38.816Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.834Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
-[debug] [2026-01-03T06:35:38.834Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.867Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
-[debug] [2026-01-03T06:35:38.869Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:22:48.776Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:48.776Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:48.779Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.779Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.779Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:22:48.887Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:22:48.888Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:38.885Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:38.885Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T06:35:38.888Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com 200
-[debug] [2026-01-03T06:35:38.888Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/identitytoolkit.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.921Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com 200
-[debug] [2026-01-03T06:35:38.924Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseremoteconfig.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.942Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com 200
-[debug] [2026-01-03T06:35:38.942Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/storage.googleapis.com [omitted]
+[debug] [2026-01-03T20:22:48.899Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:48.899Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:22:48.950Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:48.950Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:48.952Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.953Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.953Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:38.972Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:38.972Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T06:35:38.973Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:38.973Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T06:35:38.973Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.974Z] No OAuth tokens found
-[debug] [2026-01-03T06:35:38.974Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
-[debug] [2026-01-03T06:35:38.975Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
-[debug] [2026-01-03T06:35:38.982Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com 200
-[debug] [2026-01-03T06:35:38.982Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/fcm.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:38.998Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
-[debug] [2026-01-03T06:35:38.998Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
-[debug] [2026-01-03T06:35:39.006Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
-[debug] [2026-01-03T06:35:39.006Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
-[debug] [2026-01-03T06:35:39.055Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
-[debug] [2026-01-03T06:35:39.061Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:22:48.988Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:48.988Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:48.988Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.989Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:22:48.989Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:22:49.045Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:22:49.045Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:39.069Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:39.070Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
-[debug] [2026-01-03T06:35:39.090Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
-[debug] [2026-01-03T06:35:39.090Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:22:49.049Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:49.050Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:49.085Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:22:49.086Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2026-01-03T06:35:39.097Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2026-01-03T06:35:39.097Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:22:49.092Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:22:49.093Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:05.799Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:05.800Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:05.801Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.802Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.802Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:05.802Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:05.802Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.803Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.804Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:24:05.806Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:24:05.953Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:24:05.955Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:24:05.974Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.976Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.978Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.978Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.979Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:05.979Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.018Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.018Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.018Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.019Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.024Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.024Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.027Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.027Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.030Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
+[debug] [2026-01-03T20:24:06.030Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.093Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:24:06.098Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[debug] [2026-01-03T20:24:06.100Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.100Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.105Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.105Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.105Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.105Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.117Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.117Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.118Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.118Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.120Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.120Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.123Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-03T20:24:06.123Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.127Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [none]
+[debug] [2026-01-03T20:24:06.127Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com x-goog-quota-user=projects/dreamweaver-a82ac
+[debug] [2026-01-03T20:24:06.378Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
+[debug] [2026-01-03T20:24:06.378Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
+[debug] [2026-01-03T20:24:06.401Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-03T20:24:06.402Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-03T20:24:06.404Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
+[debug] [2026-01-03T20:24:06.405Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
+[debug] [2026-01-03T20:24:06.428Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-03T20:24:06.430Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.464Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.464Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:06.465Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.465Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.465Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:24:06.485Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com 403
+[debug] [2026-01-03T20:24:06.485Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebaseio.com [omitted]
+[debug] [2026-01-03T20:24:06.493Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-03T20:24:06.494Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-01-03T20:24:06.496Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-03T20:24:06.496Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-03T20:24:06.560Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:24:06.561Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.574Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.575Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:06.597Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com 200
+[debug] [2026-01-03T20:24:06.600Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dreamweaver-a82ac/services/firestore.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.654Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.655Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:06.655Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.655Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.655Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.688Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.688Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:06.690Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.691Z] Checked if tokens are valid: true, expires at: 1767475367070
+[debug] [2026-01-03T20:24:06.691Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo [none]
+[debug] [2026-01-03T20:24:06.740Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:24:06.741Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.748Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.748Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)
+[debug] [2026-01-03T20:24:06.776Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo 200
+[debug] [2026-01-03T20:24:06.776Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dreamweaver-a82ac/billingInfo {"name":"projects/dreamweaver-a82ac/billingInfo","projectId":"dreamweaver-a82ac","billingAccountName":"billingAccounts/014C53-840E3A-BAFF7D","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-03T20:24:06.783Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-03T20:24:06.784Z] > authorizing via signed-in user (karthik.hegde118@gmail.com)

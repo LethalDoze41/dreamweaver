@@ -14,25 +14,27 @@ DreamWeaver AI is a web-based application designed to generate personalized, age
 *   Basic application layout with a header.
 *   Landing page with a hero section and a call-to-action button.
 *   Story generation form at `/story/new`.
-*   Server Action to handle form submission and return a placeholder story.
-*   Integration with OpenAI's GPT-3.5-turbo to generate stories.
-*   Integration with OpenAI's DALL-E 3 to generate images.
+*   Server Action to handle form submission.
+*   Integration with **Gemini API** to generate stories.
+*   **Placeholder image generation** using `placehold.co`.
+*   Integration with ElevenLabs to generate audio narration.
+*   **Dedicated "Story View" page at `/story/view`** to display the generated story, image, and audio player.
+*   **Automatic redirection** from the form to the "Story View" page upon successful story generation.
 
 ### Planned Features
 
-*   **Audio Narration:**
-    *   Integration with a text-to-speech API for narration.
 *   **Story Vault:**
-    *   User authentication with Supabase.
-    *   Saving and retrieving stories from Supabase.
+    *   User authentication.
+    *   Saving and retrieving stories from a database.
 
-## Current Task: Image Generation
+## Current Task: Storybook View
 
-1.  **DONE** Updated the `generateStory` Server Action to call the DALL-E 3 API.
-2.  **DONE** Displayed the generated image alongside the story.
+1.  **DONE** Create a new page at `/story/view` for displaying the story.
+2.  **DONE** Design a "storybook" layout with the image, story text, and audio player.
+3.  **DONE** Update the story generation form to redirect to the new view page, passing the generated content.
 
-## Next Task: Audio Narration
+## Next Task: Story Vault
 
-1.  **TODO** Choose and install a text-to-speech library.
-2.  **TODO** Update the `generateStory` Server Action to call the text-to-speech API.
-3.  **TODO** Add an audio player to the story page.
+1.  **TODO** Set up Firebase Firestore to store stories.
+2.  **TODO** Implement functionality on the "Story View" page to save the story.
+3.  **TODO** Create a new page to display a user's saved stories.

@@ -1,16 +1,32 @@
 'use server'
 
 import { z } from 'zod';
-import OpenAI from 'openai';
+import { GoogleGenerativeAI } from '@google/generative-ai';
+import { ElevenLabsClient } from 'elevenlabs-node';
 
 const schema = z.object({
-  name: z.string(),
-  theme: z.string(),
+  name: z.string().min(1, 'Name is required'),
+  theme: z.string().min(1, 'Theme is required'),
   tone: z.string(),
   length: z.string(),
 });
 
-export async function generateStory(prevState: any, formData: FormData) {
+interface StoryState {
+  story?: string | null;
+  imageUrl?: string | null;
+  audioUrl?: string | null;
+  errors?: {
+    name?: string[];
+    theme?: string[];
+    tone?: string[];
+    length?: string[];
+    gemini?: string[];
+    elevenlabs?: string[];
+    api?: string[];
+  };
+}
+
+export async function generateStory(prevState: StoryState, formData: FormData): Promise<StoryState> {
   const validatedFields = schema.safeParse({
     name: formData.get('name'),
     theme: formData.get('theme'),
@@ -24,55 +40,70 @@ export async function generateStory(prevState: any, formData: FormData) {
     };
   }
 
-  const openai = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY,
-  });
-
-  if (!process.env.OPENAI_API_KEY) {
+  if (!process.env.GEMINI_API_KEY) {
     return {
-      errors: { openai: ['OpenAI API key is not set. Please set it in your .env.local file.'] },
+      errors: { gemini: ['Gemini API key is not set.'] },
+    };
+  }
+  
+  if (!process.env.ELEVENLABS_API_KEY) {
+    return {
+      errors: { elevenlabs: ['ElevenLabs API key is not set.'] },
     };
   }
 
   try {
-    const storyCompletion = await openai.chat.completions.create({
-      model: 'gpt-3.5-turbo',
-      messages: [
-        {
-          role: 'system',
-          content: `You are a children's story writer. You write fun, engaging, and age-appropriate stories.`,
-        },
-        {
-          role: 'user',
-          content: `Write a ${validatedFields.data.length} story for a child named ${validatedFields.data.name}. The story should be about ${validatedFields.data.theme} and have a ${validatedFields.data.tone} tone.`,
-        },
-      ],
-    });
+    // Story Generation with Gemini
+    const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+    const model = genAI.getGenerativeModel({ model: 'gemini-1.0-pro' });
 
-    const story = storyCompletion.choices[0].message.content;
+    const prompt = `Write a ${validatedFields.data.length} story for a child named ${validatedFields.data.name}. The story should be about ${validatedFields.data.theme} and have a ${validatedFields.data.tone} tone.`;
+
+    const result = await model.generateContent(prompt);
+    const response = await result.response;
+    const story = response.text();
 
     if (!story) {
       return {
-        errors: { openai: ['Failed to generate story.'] },
+        errors: { gemini: ['Failed to generate story using Gemini.'] },
       };
     }
 
-    const imageCompletion = await openai.images.generate({
-      model: 'dall-e-3',
-      prompt: `A whimsical and colorful illustration for a children's story. The main character is ${validatedFields.data.name}, and the story is set in a world of ${validatedFields.data.theme}. The tone should be ${validatedFields.data.tone}.`,
-      n: 1,
-      size: '1024x1024',
+    // Placeholder Image Generation
+    const theme = validatedFields.data.theme;
+    const imageUrl = `https://placehold.co/1024x1024/000000/FFFFFF?text=${encodeURIComponent(theme)}`;
+
+    // Audio Generation with ElevenLabs
+    const elevenlabs = new ElevenLabsClient({
+        apiKey: process.env.ELEVENLABS_API_KEY,
     });
 
-    const imageUrl = imageCompletion.data[0].url;
+    const audioStream = await elevenlabs.generate({
+        voice: 'Rachel',
+        text: story,
+        model_id: 'eleven_multilingual_v2'
+    });
+      
+    const chunks = [];
+    for await (const chunk of audioStream) {
+        chunks.push(chunk);
+    }
+    const audioBuffer = Buffer.concat(chunks);
+    const audioUrl = `data:audio/mpeg;base64,${audioBuffer.toString('base64')}`;
 
     return {
       story,
       imageUrl,
+      audioUrl,
     };
-  } catch (error) {
+  } catch (error: unknown) {
+    console.error(error);
+    let errorMessage = 'An unexpected error occurred. Please try again later.';
+    if (error instanceof Error) {
+      errorMessage = error.message;
+    }
     return {
-      errors: { openai: ['Failed to generate story and image. Please try again later.'] },
+      errors: { api: [errorMessage] },
     };
   }
 }
